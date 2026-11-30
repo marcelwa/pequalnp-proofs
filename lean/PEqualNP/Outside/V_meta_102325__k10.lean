@@ -1,8 +1,7 @@
 import PEqualNP.Defs
-import PEqualNP.Library.LRAT.LinkN2
 
 namespace PEqualNP.Outside.V_meta_102325__k10.Cofactor
-section From_Grayson_Williams_L_meta_75561_PR_77941_Apache_2_0
+section Modified_from_Grayson_Williams_L_meta_75561_PR_77941_Apache_2_0
 def bigNat_0 : Nat := Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (0x3fbfadbfb6bfaf) 64) 0xf56d7f5b7faaff6b) 64) 0x5f6adbff776dbbff) 64) 0xddadbffdffedb7ff) 64) 0x0
 def bigNat_1 : Nat := Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (0x95240088924400) 64) 0x2252400200124800) 64) 0x0
 def bigNat_2 : Nat := Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (0x40405240494050) 64) 0xa9280a480550094) 64) 0xa000000000000000) 64) 0x0) 64) 0x0
@@ -4106,13 +4105,13 @@ theorem valueV : HasCircuitSize 6 target 9 ∧ ∀ t : ℕ, HasCircuitSize 6 tar
   ⟨upperV, lowerV⟩
 
 end sixin
-end From_Grayson_Williams_L_meta_75561_PR_77941_Apache_2_0
+end Modified_from_Grayson_Williams_L_meta_75561_PR_77941_Apache_2_0
 end PEqualNP.Outside.V_meta_102325__k10.Cofactor
 
 namespace PEqualNP.Outside.V_meta_102325__k10
 open PEqualNP.CircuitLowerBounds PEqualNP.MetaComplexity
 
-section Restriction_adapted_from_0xbaylo_L_meta_47563_PR_52840_Apache_2_0
+section Total_gate_count_adapted_from_0xbaylo_L_meta_47563_PR_52840_Apache_2_0
 namespace SevenSearch
 namespace Elim
 open PEqualNP.CircuitLowerBounds
@@ -4612,7 +4611,7 @@ lemma essential_routed_gate_drop {n m : ℕ} (C : Circuit)
     (fun j hj => by simpa [B,wire] using run_gate C.gates (List.ofFn b) j hj)
     varies out different nonconstant
 
-end Restriction_adapted_from_0xbaylo_L_meta_47563_PR_52840_Apache_2_0
+end Total_gate_count_adapted_from_0xbaylo_L_meta_47563_PR_52840_Apache_2_0
 
 def fn (x : Fin 7 → Bool) : Bool :=
   (340282304885287066648308662426224558080 : Nat).testBit (tableIndex x)
