@@ -3138,6 +3138,8 @@ theorem exists_binary_drop {Y : Type} (n : ℕ) (gs : List Gate) (F : ℕ → Y 
   exact allw out hout hd
 end SevenDrop
 
+section Gate_count_and_routing_from_Marcel_Walter_V_meta_102325_PR_104844_Apache_2_0
+
 open SevenSearch.Elim SevenTrack SevenDrop
 
 lemma restrict_with_gate_drop (n m : ℕ) (C : Circuit)
@@ -3236,6 +3238,8 @@ lemma essential_routed_gate_drop {n m : ℕ} (C : Circuit)
     (fun j hj => by simpa [A,wire] using run_gate C.gates (List.ofFn a) j hj)
     (fun j hj => by simpa [B,wire] using run_gate C.gates (List.ofFn b) j hj)
     varies out different nonconstant
+
+end Gate_count_and_routing_from_Marcel_Walter_V_meta_102325_PR_104844_Apache_2_0
 
 end Total_gate_count_adapted_from_0xbaylo_L_meta_47563_PR_52840_Apache_2_0
 
