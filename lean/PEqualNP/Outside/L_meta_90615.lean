@@ -1,6 +1,8 @@
 import PEqualNP.Defs
 
 namespace PEqualNP.Outside.L_meta_90615
+section Modified_from_Raptorly1_L_meta_47169_PR_54580
+section Kernel_search_and_soundness_from_Dekelsb_L_meta_44636_PR_52628_Apache_2_0
 def bigNat_0 : Nat := Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (0x7ff) 64) 0x7ff7ffbffdffdffe) 64) 0xbffd7ffabffbffd6) 64) 0xedffeb77ffb6dff7) 64) 0xffdddbbbb6ffff77) 64) 0xfffb6bfffd7fffbf) 64) 0xffdfffedfffeffff) 64) 0x0
 def bigNat_1 : Nat := Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (0x8) 64) 0x22244449000088) 64) 0x4940002800040) 64) 0x20001200010000) 64) 0x0
 def bigNat_2 : Nat := Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (0x800) 64) 0x8008004002002001) 64) 0x4002800540040029) 64) 0x1200148800492000) 64) 0x0) 64) 0x0) 64) 0x0) 64) 0x0
@@ -4436,6 +4438,8 @@ theorem solve (s : ℕ) (h : HasCircuitSize 6 target s) :
     exact ⟨hmono, hl⟩
 
 end sixin
+end Kernel_search_and_soundness_from_Dekelsb_L_meta_44636_PR_52628_Apache_2_0
+end Modified_from_Raptorly1_L_meta_47169_PR_54580
 
 namespace DualTransport
 
