@@ -743,9 +743,6 @@ theorem compile (gs : List Gate) (out : Nat) (hg : ∀ g ∈ gs, legal g)
     · simpa [binaryCost,unaryCost,isBinary,eq,List.countP_cons] using liftBin (.inr eq)
     · simpa [binaryCost,unaryCost,isBinary,eq,List.countP_cons] using liftUn eq
 
-set_option maxRecDepth 14000 in
-set_option maxHeartbeats 0 in
-
 def raw : List W := [packed186,
   packed79,
   packed101,
@@ -1048,7 +1045,7 @@ theorem buildBinary_hit (B u : Nat) (next : State → Bool) (a b z : W)
     simp [r,leftovers]
   have ch := fun xs : List W => covered_cons u z xs
   simp only [buildBinary,annotate_eq,force_eq,revK_eq,orB_eq,ann,ha,hb,seen_eq,hpre,hmid,hpost,
-    Bool.or_false,rec_skip,Bool.not_false,Bool.true_and,hr] 
+    Bool.or_false,rec_skip,Bool.not_false,Bool.true_and,hr]
   change (consume (Nat.lor (tag u (ann z)) (covered u (S r))) next (S (z::r)) ||
     Bool.rec false
       (consume (Nat.lor (Nat.lor (tag u (ann z)) (covered u (S r))) (tag u (ann a))) next (S (z::a::r)) ||
